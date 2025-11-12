@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Conversor de Monedas</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Menú alineado a la izquierda -->
+  <nav id="menu">
+    <a href="index.html">Conversor</a>
+    <a href="imc.html">IMC</a>
+  </nav>
+
+  <!-- Contenedor del conversor -->
+  <div class="contenedor">
+    <h2 style="color: blue">Conversor de Monedas</h2>
+
+    <form id="formularioCambio">
+      <label for="cantidad">Pesos MXN:</label>
+      <input type="number" id="cantidad">
+
+      <p>Convertir a:</p>
+
+      <!-- Botones de monedas -->
+      <div id="botonesMoneda">
+        <button type="button">USD</button>
+        <button type="button">EUR</button>
+        <button type="button">CAD</button>
+        <button type="button">BRL</button>
+      </div>
+
+    <br>
+    <section id="resumen"></section>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
